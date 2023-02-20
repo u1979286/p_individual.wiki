@@ -1,0 +1,1 @@
+He completat aquest repositori de GitHub amb en tutorial del pdf de la pràctica 1. Primer he creat una conta amb el correu de la unviersitat. Després el repositori i he afegit un arxiu .html per provar-lo en la web. També he creat una token per poder accedir a GitHub en qualsevol dispositiu i lloc d'una manera més segura. 
