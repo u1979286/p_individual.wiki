@@ -28,7 +28,7 @@ Serveix per carregar una partida començada que anteriorment s'ha guardat.
 Per sortir de la pàgina. 
 
 
-**## III. Descriure les parts més rellevants de la implementació**
+## **III. Descriure les parts més rellevants de la implementació**
 En aquesta secció, s'expliquen les parts més rellevants de la implementació del joc. Aquesta secció es divideix en subseccions per a cada part clau:
 
 Part de disseny: He replicat el joc desenvolupat a teoria i he afegit els modes de joc especificats. Això implica treballar amb algoritmes de generació de cartes, establir les dificultats i configurar el sistema de puntuació.
@@ -36,7 +36,7 @@ Part de disseny: He replicat el joc desenvolupat a teoria i he afegit els modes 
 Part artística: Utilitzant CSS, he creat un estil coherent per a tot el joc. S'han aplicat estils visuals a les cartes, els botons i altres elements per a una millor experiència estètica.
 
 
-**## IV. Conclusions i problemes trobats**
+## **IV. Conclusions i problemes trobats**
 
 Els principals problemes que he trobat mentre dissenyava els modes ha estat en el moment de girar les cartes al principi. Inicialment quan es giraven es veia la imatge com si no carregués però després de provar diverses coses ja ho he solucionat.
 
